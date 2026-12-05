@@ -2,19 +2,19 @@ Origin: Slayer Editor
 Label: Slayer Editor
 Suite: stable
 Codename: stable
-Date: Thu, 03 Dec 2026 17:26:54 UTC
+Date: Sat, 05 Dec 2026 17:54:28 UTC
 Architectures: amd64
 Components: main
 Description: APT repository for Slayer Editor (Qt 6 code editor with embedded terminal)
 MD5Sum:
- 54e2f7488717cf88b6112fc038025f2c 1265 main/binary-amd64/Packages
- 83642bf5a1702fbaaf219846f76f526d 794 main/binary-amd64/Packages.gz
+ c86141a1cfea529455990891e6652b8c 1265 main/binary-amd64/Packages
+ 5743e1edea84b8a99ed431e498696bd6 795 main/binary-amd64/Packages.gz
  dd8c05531f07a4190a509bb73b0475a5 183 main/binary-amd64/Release
 SHA1:
- 7102a196c7f897a1865f90f94f81a676b1abf709 1265 main/binary-amd64/Packages
- d62221dc674937905ce8166f83e4e001ed94d211 794 main/binary-amd64/Packages.gz
+ fd76d4bfc5069886b639f39f2f1ab392c8f8811f 1265 main/binary-amd64/Packages
+ a1cefdf134f3cd614683396666f0723f65592992 795 main/binary-amd64/Packages.gz
  f6fab9d4f646080f59f7635c52b60e82671585bf 183 main/binary-amd64/Release
 SHA256:
- 0901458320afd62d638aab8a4fab85fe6acd2fe92e3a45a1974ae18338666523 1265 main/binary-amd64/Packages
- 1eb8e87328397d3367ee49035db4e7f4c3749b579340f21a4cd784d27753036b 794 main/binary-amd64/Packages.gz
+ 8f455535b9771508e50204c2888747bf7089381e839d4304543b31a717777d54 1265 main/binary-amd64/Packages
+ a8b0484f9d7412da929c0498d8ac5a430650a029987208dc6166b18f935fb741 795 main/binary-amd64/Packages.gz
  46f959e6475430a6c70f5f144c984d9ea5676307279b575caa5e5bf37ea06b87 183 main/binary-amd64/Release
