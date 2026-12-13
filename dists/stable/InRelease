@@ -5,35 +5,35 @@ Origin: Slayer Editor
 Label: Slayer Editor
 Suite: stable
 Codename: stable
-Date: Fri, 11 Dec 2026 15:51:44 UTC
+Date: Sun, 13 Dec 2026 22:21:29 UTC
 Architectures: amd64
 Components: main
 Description: APT repository for Slayer Editor (Qt 6 code editor with embedded terminal)
 MD5Sum:
- f7f6ae56486fbf195b2767b83139f1bd 1265 main/binary-amd64/Packages
- d58df864d29747b959e79be06c1894a3 794 main/binary-amd64/Packages.gz
+ 9eeb992a0ad3345bec0906c42ad1345e 1265 main/binary-amd64/Packages
+ 2af7df6b6c5a909fa26f45edcfd77e51 792 main/binary-amd64/Packages.gz
  dd8c05531f07a4190a509bb73b0475a5 183 main/binary-amd64/Release
 SHA1:
- fa6a31d17500b6ee8d1f066c868ce6a2ff103ec5 1265 main/binary-amd64/Packages
- 117b3d1aa9d7bb6cb0020be59d202529e131fdca 794 main/binary-amd64/Packages.gz
+ 19d26c52da04fa2d2d7b769f02749d469265707a 1265 main/binary-amd64/Packages
+ e1ee4dc033872c2ef75ff9edccd5e42f67487504 792 main/binary-amd64/Packages.gz
  f6fab9d4f646080f59f7635c52b60e82671585bf 183 main/binary-amd64/Release
 SHA256:
- b6187bd15aeadb1341941cf63bbb275f3c20f240d6935b927e08db7d9af1f899 1265 main/binary-amd64/Packages
- e8d3797520c28807a509f60881fcca52952c45f1f6ab9ce41722758163918774 794 main/binary-amd64/Packages.gz
+ 12d9bc2a13581d3f2ff2a62bcb8ce150316ab85dba7f908aba907c82cffd8e50 1265 main/binary-amd64/Packages
+ 34137a953462bb54cc6be6e32cca3c2c3cbf9c6f74551a341d89c5165a7e8f00 792 main/binary-amd64/Packages.gz
  46f959e6475430a6c70f5f144c984d9ea5676307279b575caa5e5bf37ea06b87 183 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE93EZhUuUK9t2zuq+EvifM+xzDJsFAmscHBAACgkQEvifM+xz
-DJtz2BAAlWhYKCLCUkXt831WH9K/wdscxBWwAzXWDpuvPRg/3Sg/usYpr2zL7PUx
-5B/EidcqeHvHjlCr9baqihNuAsPYD51MhKZu06q6GMER49uwNZggbULZEGVyuaTH
-JUrMaz1PlyoI0fL5Vq2F0BY9GjXtQmgHFQZFU8y8jpf83EYl/zAC/wIo8bgxjg3v
-betjXy+6vtE1Vb5Medw15hvJJwsPsoQ3phGnKTD4I9b6GDze/KN3wbykq3xEMmmj
-gpOee9gIdIMVJo16dA/k5row1P9PZVslZohPSfp6p7KexxY270wK6tzoGuAHPZWX
-qCqFb5HPv5lWiosqPwLoKF6BmNu4sVgE5dCfC00xfjMWZm0Vbk4eCpkrsLvMLtg6
-ywphmlLVhc1Fdf8DB+kJvsHr1gcAVJ6reDl0kjLMcRwKHrYhrZqYhozJtCWQbvze
-KcHDTPNQ5z3gHNnDEDp9FRTjbmMVR3/BAqc2yWrQrUTjkvTupWgQIbYKLwMfO9jz
-kQvI/qtMs7nY4lrvzRD+YCYDCPubURH3QW6nZqT2wWjIZxggN3mb+nJP2nk4aPnp
-ikTxWyPikzmgSHB3qvamBk277pAhU/CFftPzW1bFTq9ZxWSP60AE1rRyGiFBIaKF
-NnyMuUaa58hPTskCqGGf40tliv03Aqzwo6wWiUyc8GGB88xAh78=
-=exgh
+iQIzBAEBCgAdFiEE93EZhUuUK9t2zuq+EvifM+xzDJsFAmsfGmkACgkQEvifM+xz
+DJsdLBAAo4FPArB0I0uvmkDZMMBWSlC5RuWSq8Rto43xkAXCex3Mdh2TEH6Ke2Ld
+k5Vj930Iso9mYM9FdsezAJc4VVe7qMrs5o/SnIrkuwD7tqGre6KYU/TAwcK+NhrS
+XIA34aIq54UyTFun8Hh3TCCDT3/0u8h/AgiSaibSHBhN06IZSdvjXXux80uAnaeK
+iHQDwmtTV1gfDFlPElyV3nc2vpYoFujSJYTx/D5IrFZlToRthe33mYnUwtO3j5qF
+jsp7lzZ6JU0xwXeSK1XynzKRzrUeu4rzNz33PT2ics4yc7PWHUGi3stiLLvpYkRF
+Ih+ryWJ7b59p7m1Vjkv57DCD6Calx+1HFwy2kif522k1VvfK1kfnzICOOM3Z5l25
+YXB3/xfGbkAjkLxG6CalpI3/XdHwNZf1zQRbLR7hcQEPF9a+k24nmH54svkY7WRK
+HCG4IfoPO3v69alr+kvxna/yzU8VRwt4bnpl7FWyAuYmJul67rPRzbWD9pnMbdFC
+t99p6ahPbyX/JrpacixqXv3TwwB+pI9zo7KStzIoO7+4Aidf+BOSjTr8B7GZSUCu
+SMF+ElzLKPSyUXxfM/KGe2GHxilGez1SpKrEjt1zibZ9ErzFD9etQoiwFe2DqlG0
+WIxtm3jSkVz0W2sfO1kBRYLg2ifAvxMfrKFzNd+w2Rkh2oQaSOI=
+=7bEm
 -----END PGP SIGNATURE-----

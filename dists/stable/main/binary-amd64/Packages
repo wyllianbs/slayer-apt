@@ -1,5 +1,5 @@
 Package: slayer-editor
-Version: 1.0.3-1
+Version: 1.0.4-1
 Architecture: amd64
 Maintainer: Wyllian Bezerra da Silva <wyllianbs@gmail.com>
 Installed-Size: 5098
@@ -9,11 +9,11 @@ Suggests: rustc, golang-go, nodejs, default-jdk, php-cli
 Homepage: https://github.com/wyllianbs/SE
 Priority: optional
 Section: editors
-Filename: pool/main/s/slayer-editor/slayer-editor_1.0.3-1_amd64.deb
-Size: 2340140
-SHA256: 4b11804453e911497cf54b6126683ca7295355a2f595022fb2113a7c41dce8fa
-SHA1: 6e01184504da7a9a048325aa37235058e16f5345
-MD5sum: 71929de6020c80a682b8c9a96aeb505b
+Filename: pool/main/s/slayer-editor/slayer-editor_1.0.4-1_amd64.deb
+Size: 2341216
+SHA256: 99ec3d43e96bcfe2d75120cd269415db1342c913c41ec03e14f1b3d465433f04
+SHA1: 5da157feec11d155161333cd94da4e5f79fd1717
+MD5sum: 08f65dff5db95bfacb5c938da4e3d60e
 Description: lightweight code editor with an embedded terminal
  Slayer Editor is a Qt 6 code editor with tabs, syntax highlighting,
  auto-indentation, auto-closing pairs, find/replace and several color themes.
